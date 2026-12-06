@@ -1,6 +1,6 @@
-# RTunes (RahiTunes) - Official Android Music Streaming App
+# RTunes (RahiTunes) - Free Open-Source Music Streaming App (Spotify & YouTube Music Alternative)
 
-Official Android APK releases for **RTunes** (also known as **RahiTunes**), a free and open-source next-generation digital audio player with over 100 million songs, zero ads, bit-perfect DAC routing, and offline downloads.
+Official Android APK releases for **RTunes** (also known as **RahiTunes**), a free, open-source, ad-free alternative to Spotify and YouTube Music with over 100 million songs, playlist importing, bit-perfect DAC routing, and offline downloads.
 
 🌐 **Official Website:** [https://r-tunes.vercel.app](https://r-tunes.vercel.app)  
 📦 **Direct Web Download:** [r-tunes.vercel.app](https://r-tunes.vercel.app)
@@ -19,9 +19,9 @@ Official Android APK releases for **RTunes** (also known as **RahiTunes**), a fr
 
 ---
 
-### ✨ Key Features
-- **Zero Ads & Zero Subscriptions:** 100% free forever without audio interruptions.
-- **Over 100 Million Songs:** Stream and search high-quality tracks instantly.
+### ✨ Why Choose RTunes?
+- **Free Alternative to Spotify & YouTube Music:** Stream 100M+ tracks with zero ads and zero subscriptions.
+- **Playlist Importer:** Bring your existing YouTube & Spotify playlists directly into RTunes.
 - **Offline Playback:** Download songs and playlists directly to your phone.
 - **Background Streaming:** Keep listening with screen locked or while multitasking.
 - **Bit-Perfect Audio:** High-fidelity DAC support for audiophile sound.
