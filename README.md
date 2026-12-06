@@ -1,31 +1,29 @@
 # RTunes (RahiTunes) - Free Open-Source Music Streaming App (Spotify & YouTube Music Alternative)
 
-Official Android APK releases for **RTunes** (also known as **RahiTunes**), a free, open-source, ad-free alternative to Spotify and YouTube Music with over 100 million songs, playlist importing, bit-perfect DAC routing, and offline downloads.
+Official Android APK releases for **RTunes** (also known as **RahiTunes**), a free, open-source, ad-free alternative to Spotify and YouTube Music with over 100 million songs, YouTube & Spotify playlist importing, bit-perfect DAC routing, synced lyrics, and offline downloads.
 
 🌐 **Official Website:** [https://r-tunes.vercel.app](https://r-tunes.vercel.app)  
-📦 **Direct Web Download:** [r-tunes.vercel.app](https://r-tunes.vercel.app)
+📦 **Direct Web Portal:** [r-tunes.vercel.app](https://r-tunes.vercel.app)  
+👤 **Developer:** [Rahul Jangra (@devrahulin)](https://github.com/devrahulin)
 
 ---
 
 ### 📥 Direct APK Downloads
-- [Download RTunes APK (v3.0.0)](./RTunes-v3.0.0.apk)
+- [Download Latest RTunes APK (v4.0.0)](./RTunes-v4.0.0.apk)
+- [View All Releases](https://github.com/devrahulin/RahiTunes/releases)
 - [Download app-debug.apk](./app-debug.apk)
 
-### 🚀 What's New
-- Cyber-Neon Electric Purple Dark Aesthetic redesign.
-- Dedicated **Library Tab** with YouTube & Spotify Playlist Importers.
-- **Global Trending Hits** feed.
-- **Zero-Lag Audio Pre-Buffering** for instant song changes.
+### 🚀 What's New in v4.0.0
+- **Rewritten Audio Streaming Architecture:** Pure audio-only downloads and zero-error fallback playback.
+- **Dedicated Library Tab:** Built-in **YouTube & Spotify Playlist Importers**.
+- **Global Trending Hits** feed and **Zero-Lag Audio Pre-Buffering**.
 
 ---
 
 ### ✨ Why Choose RTunes?
 - **Free Alternative to Spotify & YouTube Music:** Stream 100M+ tracks with zero ads and zero subscriptions.
-- **Playlist Importer:** Bring your existing YouTube & Spotify playlists directly into RTunes.
-- **Offline Playback:** Download songs and playlists directly to your phone.
-- **Background Streaming:** Keep listening with screen locked or while multitasking.
-- **Bit-Perfect Audio:** High-fidelity DAC support for audiophile sound.
-- **Android Auto:** Seamless vehicle playback integration.
+- **Background Playback & Offline Downloads:** Keep listening with your screen off or download tracks offline.
+- **Synced Lyrics & Bit-Perfect Audio:** Real-time synchronized lyrics and high-fidelity DAC support.
+- **Android Auto & No Login Required:** Seamless vehicle playback without creating an account.
 
-*Visit the official website at [https://r-tunes.vercel.app](https://r-tunes.vercel.app).*  
-*For full source code, visit [rahitunes-sourcecode](https://github.com/builtbyrahulX/rahitunes-sourcecode).*
+*Visit the official website at [https://r-tunes.vercel.app](https://r-tunes.vercel.app).*
