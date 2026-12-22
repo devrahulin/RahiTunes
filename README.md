@@ -1,29 +1,32 @@
-# RTunes (RahiTunes) - Free Ad-Free Music Streaming App (Spotify & YouTube Music Alternative)
+# RahiTunes (RTunes) — Ad-Free Android Music Streaming App
 
-Official Android APK releases for **RTunes** (also known as **RahiTunes**), a free, privacy-first, ad-free alternative to Spotify and YouTube Music with over 100 million songs, YouTube & Spotify playlist importing, bit-perfect DAC routing, synced lyrics, and offline downloads.
+Official releases for **RahiTunes** (**RTunes**), a free, ad-free Android music streaming app with over 100 million songs, Google & YouTube Music library sync, silent offline downloads, synced lyrics, bit-perfect audio routing, and Android Auto support.
 
-🌐 **Official Website:** [https://r-tunes.vercel.app](https://r-tunes.vercel.app)  
-📦 **Direct Web Portal:** [r-tunes.vercel.app](https://r-tunes.vercel.app)  
-👤 **Developer:** [Rahul Jangra (@devrahulin)](https://github.com/devrahulin)
-
----
-
-### 📥 Direct APK Downloads
-- [Download Latest RTunes APK (v4.0.0)](./RTunes-v4.0.0.apk)
-- [View All Releases](https://github.com/devrahulin/RahiTunes/releases)
-- [Download app-debug.apk](./app-debug.apk)
-
-### 🚀 What's New in v4.0.0
-- **Rewritten Audio Streaming Architecture:** Pure audio-only downloads and zero-error fallback playback.
-- **Dedicated Library Tab:** Built-in **YouTube & Spotify Playlist Importers**.
-- **Global Trending Hits** feed and **Zero-Lag Audio Pre-Buffering**.
+- **Official Website:** [https://r-tunes.vercel.app](https://r-tunes.vercel.app)
+- **Developer:** [Rahul Jangra (@devrahulin)](https://github.com/devrahulin)
+- **Portfolio:** [builtbyrahulX](https://cv-git-main-builtbyrahulx.vercel.app/)
+- **Contact:** [rahibladex@gmail.com](mailto:rahibladex@gmail.com)
 
 ---
 
-### ✨ Why Choose RTunes?
-- **Free Alternative to Spotify & YouTube Music:** Stream 100M+ tracks with zero ads and zero subscriptions.
-- **Background Playback & Offline Downloads:** Keep listening with your screen off or download tracks offline.
-- **Synced Lyrics & Bit-Perfect Audio:** Real-time synchronized lyrics and high-fidelity DAC support.
-- **Android Auto & No Login Required:** Seamless vehicle playback without creating an account.
+### Download Latest Release (v9.0.3)
+- [Download RahiTunes v9.0.3 APK](https://github.com/devrahulin/RahiTunes/releases/download/v9.0.3/RTunes-v9.0.3.apk)
+- [View Latest Release Notes](https://github.com/devrahulin/RahiTunes/releases/latest)
 
-*Visit the official website at [https://r-tunes.vercel.app](https://r-tunes.vercel.app).*
+### What's New in v9.0.3
+- **Background Playback Stability:** Fixed unexpected playback pauses and ensured persistent media notification controls stay reliable.
+- **Google Sign-In & YouTube Library Sync:** Connect your Google account to automatically sync your YouTube Liked Songs and saved playlists directly into your Library.
+- **Redesigned Library & Settings:** Clean, streamlined Library layout and simplified Settings with a redesigned About Developer page.
+- **Silent Background Downloads:** Offline caching runs quietly in the background without intrusive download notifications.
+- **Faster Startup & Smoother UI:** Optimized startup speed, frame pacing, and playback transitions.
+
+---
+
+### Key Features
+- **100M+ Songs Free & Ad-Free:** Stream music with zero ads and zero subscriptions.
+- **YouTube Library Auto-Sync:** Sync liked music and saved playlists seamlessly after signing in with Google.
+- **Silent Offline Caching:** Download tracks for offline listening quietly in the background.
+- **Synced Lyrics & Hi-Fi Audio:** Real-time synchronized lyrics, equalizer controls, audio focus handling, and bit-perfect DAC support.
+- **Android Auto & PiP Support:** Listen safely in your car or keep controls handy with Picture-in-Picture mode.
+
+*Visit [r-tunes.vercel.app](https://r-tunes.vercel.app) for more details.*
