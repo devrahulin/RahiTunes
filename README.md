@@ -1,4 +1,4 @@
-# RahiTunes (RTunes) — Ad-Free Android Music Streaming App
+# RahiTunes (RTunes) - Ad-Free Android Music Streaming App
 
 Official releases for **RahiTunes** (**RTunes**), a free, ad-free Android music streaming app with over 100 million songs, Google & YouTube Music library sync, silent offline downloads, synced lyrics, bit-perfect audio routing, and Android Auto support.
 
@@ -9,16 +9,16 @@ Official releases for **RahiTunes** (**RTunes**), a free, ad-free Android music 
 
 ---
 
-### Download Latest Release (v9.0.3)
-- [Download RahiTunes v9.0.3 APK](https://github.com/devrahulin/RahiTunes/releases/download/v9.0.3/RTunes-v9.0.3.apk)
+### Download Latest Release (v9.0.4)
+- [Download RahiTunes v9.0.4 APK](https://github.com/devrahulin/RahiTunes/releases/download/v9.0.4/RTunes-v9.0.4.apk)
 - [View Latest Release Notes](https://github.com/devrahulin/RahiTunes/releases/latest)
 
-### What's New in v9.0.3
-- **Background Playback Stability:** Fixed unexpected playback pauses and ensured persistent media notification controls stay reliable.
-- **Google Sign-In & YouTube Library Sync:** Connect your Google account to automatically sync your YouTube Liked Songs and saved playlists directly into your Library.
-- **Redesigned Library & Settings:** Clean, streamlined Library layout and simplified Settings with a redesigned About Developer page.
-- **Silent Background Downloads:** Offline caching runs quietly in the background without intrusive download notifications.
-- **Faster Startup & Smoother UI:** Optimized startup speed, frame pacing, and playback transitions.
+### What's New in v9.0.4
+- **AMOLED Pure Black Mode:** Added a dedicated AMOLED Pure Black option in Settings -> Interface & Controls for true pixel-off dark backgrounds.
+- **Silent Background Downloads:** Song downloads and caching run completely silently in the background with zero download notifications.
+- **Explore Mood & Language Artwork:** Redesigned Explore mood & language pills with unique custom artwork per category.
+- **Self-Hosted Fonts & Faster UI:** Removed Google Fonts CDN dependency and sped up UI loading and navigation transitions across the app.
+- **Animated Onboarding & Play Store Updates:** Added live animated wallpaper on the onboarding screen and switched app updates to Google Play Store.
 
 ---
 
